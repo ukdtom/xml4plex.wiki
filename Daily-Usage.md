@@ -3,9 +3,9 @@ Then when you are viewing a movie, show, season or episode from a shared server,
 
 ![Buttons](https://github.com/ukdtom/xml4plex/blob/main/wiki/Buttons.png)
 
-    • First icon from the left is “Show XML”
-    • Middle icon is “Show JSON”
-    • And the icon to the right is “Download”
+* First icon from the left is “Show XML”
+* Middle icon is “Show JSON”
+* And the icon to the right is “Download”
 
 ## Show XML
 When you click on that, a new tab will open and show you the XML info for the media, just like it normally does for your own server
