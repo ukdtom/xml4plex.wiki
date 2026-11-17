@@ -14,5 +14,9 @@ Click “Load Unpacked” on the top left of the screen, and select the “src�
 
 Click on “details” and make sure that “Pin to toolbar” is enabled
 
+![Details](https://github.com/ukdtom/xml4plex/blob/main/wiki/Details.png)
+
 ![Pinned](https://github.com/ukdtom/xml4plex/blob/main/wiki/Pinned.png)
+
+
 
