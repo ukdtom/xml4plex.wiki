@@ -10,3 +10,13 @@ Then when you are viewing a movie, show, season or episode from a shared server,
 ## Show XML
 When you click on that, a new tab will open and show you the XML info for the media, just like it normally does for your own server
 Note that you also can select this on Show and Season level if needed
+
+## Show JSON
+When you click on that, the same as above will happen, except it’ll show the information as JSON instead
+
+## Download
+When you click on that, a modal dialogue will show allowing you to select media’s and external subtitles you want to add to the download queue
+
+![Download](https://github.com/ukdtom/xml4plex/blob/main/wiki/SelDownload.png)
+
+Remember to start the queue afterwards!
