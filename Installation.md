@@ -10,5 +10,5 @@ Click “Load Unpacked” on the top left of the screen, and select the “src�
 
 ![Unpacked](https://github.com/ukdtom/xml4plex/blob/main/wiki/LoadUnpacked.png)
 
-
+![folder](https://github.com/ukdtom/xml4plex/blob/main/wiki/SelFolder.png)
 
