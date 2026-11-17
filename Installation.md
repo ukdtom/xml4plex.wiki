@@ -12,3 +12,7 @@ Click “Load Unpacked” on the top left of the screen, and select the “src�
 
 ![folder](https://github.com/ukdtom/xml4plex/blob/main/wiki/SelFolder.png)
 
+Click on “details” and make sure that “Pin to toolbar” is enabled
+
+![Pinned](https://github.com/ukdtom/xml4plex/blob/main/wiki/Pinned.png)
+
