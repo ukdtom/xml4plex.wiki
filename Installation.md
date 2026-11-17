@@ -8,3 +8,7 @@ Make sure Developer mode is on ( Top right of the screen )
 
 Click “Load Unpacked” on the top left of the screen, and select the “src” directory in the extracted download
 
+![Unpacked](https://github.com/ukdtom/xml4plex/blob/main/wiki/LoadUnpacked.png)
+
+
+
