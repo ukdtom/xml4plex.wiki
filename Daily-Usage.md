@@ -19,6 +19,6 @@ When you click on that, a modal dialogue will show allowing you to select mediaâ
 
 ![Download](https://github.com/ukdtom/xml4plex/blob/main/wiki/SelDownload.png)
 
-This works on an episode, a season or a movie
+This works on an episode, a season, a show or a movie
 
 Remember to start the queue afterwards!
