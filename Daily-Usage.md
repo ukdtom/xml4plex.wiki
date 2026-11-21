@@ -1,7 +1,6 @@
 To use this plug-in, simply browse to https://app.plex.tv/
 Then when you are viewing a movie, show, season or episode from a shared server, you should see 3 new icons right under the title
 
-![Buttons](https://github.com/ukdtom/xml4plex/blob/main/wiki/Buttons.png)
 [[images/Buttons.png]]
 
 * First icon from the left is “Show XML”
@@ -18,7 +17,6 @@ When you click on that, the same as above will happen, except it’ll show the i
 ## Download
 When you click on that, a modal dialogue will show allowing you to select media’s and external subtitles you want to add to the download queue
 
-![Download](https://github.com/ukdtom/xml4plex/blob/main/wiki/SelDownload.png)
 [[images/SelDownload.png]]
 
 This works on an episode, a season, a show or a movie
