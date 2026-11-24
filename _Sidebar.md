@@ -5,3 +5,4 @@
 * [[Defaults|Defaults]]
 * [[Daily Usage|Daily-Usage]]
 * [[Download Queue|Queue]]
+* [[Update|Update]]
