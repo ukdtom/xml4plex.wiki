@@ -1,6 +1,4 @@
-To install the plug-in, download the latest release from github and unzip it on your drive ( https://github.com/ukdtom/xmlplex/releases/latest )
-
-Then in Edge, go to here:
+In Edge, go to here:
 
 [[images/Installation-Edge.png]]
 

@@ -1,6 +1,4 @@
-To install the plug-in, download the latest release from github and unzip it on your drive ( https://github.com/ukdtom/xmlplex/releases/latest )
-
-Then in Chrome, paste the following into the url:  `chrome://extensions/`
+In Chrome, paste the following into the url:  `chrome://extensions/`
 
 Make sure Developer mode is on ( Top right of the screen )
 
