@@ -1,4 +1,4 @@
-# <img alt="xml4Plex" src="images/logo.png" width="32"> Welcome to XML4Plex, a Chrome extension that can add to your Plex experience
+# <img alt="xml4Plex" src="images/logo.png" width="32"> Welcome to XML4Plex, a Chrome/Edge extension that can add to your Plex experience
 
 The plug-in can do 3 things:
 
