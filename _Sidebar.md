@@ -2,6 +2,8 @@
 * [[Home|Home]]
 * [[About XML4Plex|About]]
 * [[Installing|Installation]]
+  * [[Chrome|Installation-Chrome]]
+  * [[Edge|Installation-Edge]]
 * [[Defaults|Defaults]]
 * [[Daily Usage|Daily-Usage]]
 * [[Download Queue|Queue]]
