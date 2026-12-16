@@ -9,13 +9,25 @@ Then when you are viewing an artist, album, movie, show, season or episode from 
 
 ## Show XML
 When you click on that, a new tab will open and show you the XML info for the media, just like it normally does for your own server, but this time also for a shared server
-Note that you also can select this on Artist, Album, Movie, Show, Season and episode level if needed
+
+**Note:** Plex normally only allows you to view XML info from your own server, and only for:
+* Movie
+* Episode
+* Track
+
+With this, you can both on your own server, as well as on a shared server get it from:
+
+* Movie
+* Show
+* Season
+* Artist
+* Album
 
 ## Show JSON
 When you click on that, the same as above will happen, except it’ll show the information as JSON instead
 
 ## Download
-When you click on that, a modal dialogue will show allowing you to select media’s and external subtitles you want to add to the download queue
+When you click on that, a modal dialogue will show allowing you to select medias, external subtitles, posters and lyrics you want to add to the download queue
 
 [[images/SelDownload.png]]
 
