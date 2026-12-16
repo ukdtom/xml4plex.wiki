@@ -1,5 +1,5 @@
 To use this plug-in, simply browse to https://app.plex.tv/
-Then when you are viewing a movie, show, season or episode from a shared server, you should see 3 new icons right under the title
+Then when you are viewing an artist, album, movie, show, season or episode from a Plex Media Server, you should see 3 new icons right under the title
 
 [[images/Buttons.png]]
 
