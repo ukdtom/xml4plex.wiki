@@ -8,8 +8,8 @@ Then when you are viewing an artist, album, movie, show, season or episode from 
 * And the icon to the right is “Download”
 
 ## Show XML
-When you click on that, a new tab will open and show you the XML info for the media, just like it normally does for your own server
-Note that you also can select this on Show and Season level if needed
+When you click on that, a new tab will open and show you the XML info for the media, just like it normally does for your own server, but this time also for a shared server
+Note that you also can select this on Artist, Album, Movie, Show, Season and episode level if needed
 
 ## Show JSON
 When you click on that, the same as above will happen, except it’ll show the information as JSON instead
@@ -19,6 +19,6 @@ When you click on that, a modal dialogue will show allowing you to select media�
 
 [[images/SelDownload.png]]
 
-This works on an episode, a season, a show or a movie
+This works on an episode, a season, a show, a movie, an artist and an album
 
 Remember to start the queue afterwards!
